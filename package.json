@@ -1,0 +1,14 @@
+{
+  "name": "pr6-joi-validation-notyf",
+  "version": "1.0.0",
+  "description": "Практичне завдання № 6 — Валідація даних Joi та сповіщення Notyf",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "joi": "^17.13.3",
+    "pug": "^3.0.3"
+  }
+}
